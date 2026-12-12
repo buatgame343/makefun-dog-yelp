@@ -12,3 +12,6 @@ Run with `python3 main.py`.
 ![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/buatgame343/makefun-dog-yelp/reward.svg)
 
 Bounty: https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde
+
+[make.fun bounty](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+
